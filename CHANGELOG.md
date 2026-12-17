@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.2 — 2026-12-17
+
+- Ghép video: thêm tuỳ chọn chuyển cảnh Cross dissolve (mờ chồng 1 giây) giữa các video, cả hình lẫn tiếng
+- Sóng âm: 30 mẫu (có vòng tròn), chọn vị trí giữa màn hình / dưới giữa
+- Khung camera: tuỳ chọn ghép khung camera lên video, 100 mẫu (camcorder, VHS, DSLR, cine, studio, khung bố cục, lấy nét, đo sáng...)
+- Cửa sổ mở ở trạng thái phóng to
+
 ## v0.1.1 — 2026-11-17
 
 - Số video xử lý song song: chọn Tự động hoặc tự nhập từ 1 đến 16, đổi được ngay cả khi đang render (video đang chạy không bị dừng)
